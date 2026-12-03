@@ -26,6 +26,50 @@ Me gusta experimentar con nuevas herramientas, desarrollar proyectos y aprender 
 
 ---
 
+
+---
+
+## Perfil profesional
+
+Soy estudiante de Ingeniería en Tecnología de Software, interesado en incorporarme al entorno profesional para poner en práctica mis conocimientos, adquirir experiencia y seguir desarrollándome como programador.
+
+### Lo que puedo aportar
+
+- Conocimientos en programación y desarrollo de software.
+- Desarrollo de proyectos académicos y personales.
+- Manejo de bases de datos y herramientas de desarrollo.
+- Capacidad para trabajar en equipo y colaborar en proyectos.
+- Interés por aprender nuevas tecnologías y resolver problemas.
+
+### Experiencia y formación complementaria
+
+- Participación en hackathons universitarios.
+- Certificación en Excel.
+- Cursos complementarios de ciberseguridad.
+- Formación continua en desarrollo de software.
+
+### Busco oportunidades en
+
+- Prácticas profesionales.
+- Programador Junior.
+- Desarrollo de software.
+- Desarrollo web.
+- Colaboraciones en proyectos tecnológicos.
+
+<div align="center">
+
+**¿Tienes una oportunidad o un proyecto interesante?**
+
+Estoy abierto a colaborar y seguir aprendiendo.
+
+[![Contactar por correo](https://img.shields.io/badge/Contactarme-EAACA8?style=for-the-badge&logo=gmail&logoColor=white)](mailto:TU_CORREO)
+
+[![Descargar CV](https://img.shields.io/badge/Mi_Curriculum-AEC6CF?style=for-the-badge&logo=readthedocs&logoColor=white)](URL_DE_TU_CV)
+
+</div>
+
+---
+
 ## Tecnologías
 
 ### Lenguajes de programación
@@ -68,25 +112,6 @@ Aplicación para aprender y practicar guitarra.
 ---
 <!-- GIF PRINCIPAL -->
 <img src="./monkey-pissed.gif" width="100%" alt="Rodri programando">
-
-## Estadísticas
-
-<div align="center">
-
-<img 
-  src="https://github-readme-stats.vercel.app/api?username=RodriSp1&show_icons=true&hide_border=true&bg_color=00000000&title_color=A78BFA&icon_color=93C5FD&text_color=C4B5FD&locale=es"
-  height="165"
-  alt="Estadísticas de GitHub"
-/>
-
-<img 
-  src="https://github-readme-stats.vercel.app/api/top-langs/?username=RodriSp1&layout=compact&hide_border=true&bg_color=00000000&title_color=A78BFA&text_color=C4B5FD&locale=es"
-  height="165"
-  alt="Lenguajes más utilizados"
-/>
-
-</div>
-
 
 ---
 
