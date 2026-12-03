@@ -68,15 +68,25 @@ Aplicación para aprender y practicar guitarra.
 ---
 <!-- GIF PRINCIPAL -->
 <img src="./monkey-pissed.gif" width="100%" alt="Rodri programando">
+
 ## Estadísticas
 
 <div align="center">
 
-<img height="150" src="https://github-readme-stats.vercel.app/api?username=RodriSp1&show_icons=true&theme=default&hide_border=true&title_color=7C83FD&icon_color=9B8FE8&text_color=68738A&bg_color=FFFFFF00&locale=es" alt="Estadísticas">
+<img 
+  src="https://github-readme-stats.vercel.app/api?username=RodriSp1&show_icons=true&hide_border=true&bg_color=00000000&title_color=A78BFA&icon_color=93C5FD&text_color=C4B5FD&locale=es"
+  height="165"
+  alt="Estadísticas de GitHub"
+/>
 
-<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RodriSp1&layout=compact&theme=default&hide_border=true&title_color=7C83FD&text_color=68738A&bg_color=FFFFFF00&locale=es" alt="Lenguajes">
+<img 
+  src="https://github-readme-stats.vercel.app/api/top-langs/?username=RodriSp1&layout=compact&hide_border=true&bg_color=00000000&title_color=A78BFA&text_color=C4B5FD&locale=es"
+  height="165"
+  alt="Lenguajes más utilizados"
+/>
 
 </div>
+
 
 ---
 
