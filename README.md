@@ -1,11 +1,6 @@
 
 <div align="center">
 
-<!-- BANNER ANIMADO -->
-<img src="./monkey-pissed.gif" width="100%" alt="Banner animado">
-
-<br>
-
 # Rodri Santini
 
 ### Estudiante de Ingeniería en Tecnología de Software
@@ -22,16 +17,7 @@ Campeche, México · Universidad Autónoma de Campeche
 
 ## Sobre mí
 
-</div>
-
-<p align="center">
-Estudiante de Ingeniería en Tecnología de Software, apasionado por la programación,
-el desarrollo de software y la tecnología. Me interesa crear soluciones digitales,
-experimentar con nuevas herramientas y desarrollar proyectos que me permitan
-seguir creciendo profesionalmente.
-</p>
-
-<div align="center">
+Estudiante de Ingeniería en Tecnología de Software, interesado en la programación, el desarrollo de software y la tecnología. Me gusta crear soluciones digitales, experimentar con nuevas herramientas y desarrollar proyectos que me permitan seguir creciendo profesionalmente.
 
 `Desarrollo de software` · `Bases de datos` · `Ciberseguridad` · `Desarrollo web`
 
@@ -43,31 +29,20 @@ seguir creciendo profesionalmente.
 
 ## Perfil profesional
 
-<p>
-Busco oportunidades para poner en práctica mis conocimientos, adquirir experiencia
-en entornos profesionales y continuar desarrollándome como programador.
-</p>
+</div>
 
-### ¿Qué puedo aportar?
+- Programación: Python, Java y JavaScript.
+- Bases de datos: MySQL y Supabase.
+- Desarrollo web: HTML5 y CSS3.
+- Herramientas: Git, GitHub y Visual Studio Code.
+- Colaboración: trabajo en equipo y hackathons universitarios.
+- Formación: certificación en Excel y cursos de ciberseguridad.
 
-| Área | Conocimientos y experiencia |
-|:---:|:---|
-| Programación | Python, Java y JavaScript |
-| Bases de datos | MySQL y Supabase |
-| Desarrollo web | HTML5 y CSS3 |
-| Colaboración | Trabajo en equipo y hackathons |
-| Formación | Excel y cursos de ciberseguridad |
-
-### Formación complementaria
-
-- Participación en hackathons universitarios.
-- Certificación en Excel.
-- Cursos complementarios de ciberseguridad.
-- Desarrollo de proyectos académicos y personales.
+<div align="center">
 
 ### Oportunidades de interés
 
-`Prácticas profesionales` · `Desarrollador Junior` · `Desarrollo web` · `Proyectos tecnológicos`
+`Prácticas profesionales` · `Desarrollador Junior` · `Desarrollo web`
 
 </div>
 
@@ -105,9 +80,7 @@ en entornos profesionales y continuar desarrollándome como programador.
 
 ### Mon-Gui — Acordes y rasgueos
 
-Aplicación enfocada en el aprendizaje y la práctica de guitarra, diseñada para organizar canciones, consultar acordes y practicar patrones de rasgueo.
-
-**Características**
+Aplicación para organizar canciones, consultar acordes y practicar patrones de rasgueo.
 
 - Biblioteca de acordes.
 - Patrones de rasgueo.
@@ -124,9 +97,9 @@ Aplicación enfocada en el aprendizaje y la práctica de guitarra, diseñada par
 
 ## Estadísticas de GitHub
 
-<img src="https://github-readme-stats.vercel.app/api?username=RodriSp1&show_icons=true&hide_border=true&bg_color=00000000&title_color=A78BFA&icon_color=93C5FD&text_color=C4B5FD&locale=es" height="160" alt="Estadísticas de GitHub">
+<img src="https://github-readme-stats.vercel.app/api?username=RodriSp1&show_icons=true&hide_border=true&bg_color=00000000&title_color=A78BFA&icon_color=93C5FD&text_color=C4B5FD&locale=es" width="49%" alt="Estadísticas de GitHub">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RodriSp1&layout=compact&hide_border=true&bg_color=00000000&title_color=A78BFA&text_color=C4B5FD&locale=es" height="160" alt="Lenguajes más utilizados">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RodriSp1&layout=compact&hide_border=true&bg_color=00000000&title_color=A78BFA&text_color=C4B5FD&locale=es" width="49%" alt="Lenguajes más utilizados">
 
 </div>
 
@@ -148,6 +121,12 @@ Conectemos y compartamos ideas.
 ---
 
 <div align="center">
+
+## Un poco de código y paciencia
+
+<img src="./monkey-pissed.gif" width="280" alt="Mono programando">
+
+<br>
 
 *Desarrollando ideas, aprendiendo constantemente y escribiendo código.*
 
