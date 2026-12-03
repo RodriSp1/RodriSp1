@@ -1,10 +1,7 @@
 
 <div align="center">
 
-<!-- GIF PRINCIPAL -->
-<img src="./monkey-pissed.gif" width="100%" alt="Rodri programando">
-
-# Royfran Rodrigo
+# Rodri Santini
 
 **Estudiante de Ingeniería en Tecnología de Software**
 
@@ -69,7 +66,8 @@ Aplicación para aprender y practicar guitarra.
 [Explorar proyecto →](https://github.com/RodriSp1/Mon-Gui-Acordes)
 
 ---
-
+<!-- GIF PRINCIPAL -->
+<img src="./monkey-pissed.gif" width="100%" alt="Rodri programando">
 ## Estadísticas
 
 <div align="center">
