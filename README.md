@@ -1,8 +1,8 @@
 
 <div align="center">
 
-<!-- GIF O BANNER PRINCIPAL -->
-<img src="https://www.foroazkenarock.com/t67424-gif-mono-cabreado" width="100%" alt="Banner animado">
+<!-- GIF PRINCIPAL -->
+<img src="./monkey-pissed.gif" width="100%" alt="Rodri programando">
 
 # Royfran Rodrigo
 
@@ -10,7 +10,7 @@
 
 Campeche, México · Universidad Autónoma de Campeche
 
-[GitHub](https://github.com/RodriSp1) · [Correo](mailto:TU_CORREO)
+[GitHub](https://github.com/RodriSp1)
 
 </div>
 
@@ -18,14 +18,14 @@ Campeche, México · Universidad Autónoma de Campeche
 
 ## Sobre mí
 
-Soy estudiante de Ingeniería en Tecnología de Software, apasionado por la tecnología, el desarrollo de software y la creación de soluciones digitales.
+Estudiante de Ingeniería en Tecnología de Software, apasionado por la programación, el desarrollo de software y la tecnología.
 
-Me gusta aprender nuevas herramientas, experimentar con diferentes tecnologías y participar en proyectos que me permitan desarrollar mis habilidades.
+Me gusta experimentar con nuevas herramientas, desarrollar proyectos y aprender constantemente.
 
-- Actualmente aprendiendo y desarrollando proyectos de software.
-- Interesado en programación, bases de datos y ciberseguridad.
+- Estudiante de Ingeniería en Tecnología de Software.
+- Interesado en desarrollo de software y ciberseguridad.
+- Explorando bases de datos y desarrollo web.
 - Participante en hackathons y proyectos colaborativos.
-- Siempre buscando nuevos retos y oportunidades de aprendizaje.
 
 ---
 
@@ -33,23 +33,25 @@ Me gusta aprender nuevas herramientas, experimentar con diferentes tecnologías 
 
 ### Lenguajes de programación
 
-| Tecnología | Documentación / Descarga |
-|:---:|:---:|
-| ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) | [Descargar Python](https://www.python.org/downloads/) |
-| ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) | [Descargar Java](https://www.oracle.com/java/technologies/downloads/) |
-| ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | [Documentación JavaScript](https://developer.mozilla.org/es/docs/Web/JavaScript) |
-| ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) | [Aprender HTML](https://developer.mozilla.org/es/docs/Web/HTML) |
-| ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) | [Aprender CSS](https://developer.mozilla.org/es/docs/Web/CSS) |
-| ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white) | [MySQL Community](https://dev.mysql.com/downloads/) |
+<div align="left">
+
+[![Python](https://img.shields.io/badge/Python-A8DADC?style=flat-square&logo=python&logoColor=263238)](https://www.python.org/downloads/)
+[![Java](https://img.shields.io/badge/Java-F4B183?style=flat-square&logo=openjdk&logoColor=263238)](https://www.oracle.com/java/technologies/downloads/)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F9E79F?style=flat-square&logo=javascript&logoColor=263238)](https://developer.mozilla.org/es/docs/Web/JavaScript)
+[![HTML5](https://img.shields.io/badge/HTML5-F5B7A1?style=flat-square&logo=html5&logoColor=263238)](https://developer.mozilla.org/es/docs/Web/HTML)
+[![CSS3](https://img.shields.io/badge/CSS3-A9CCE3?style=flat-square&logo=css3&logoColor=263238)](https://developer.mozilla.org/es/docs/Web/CSS)
+[![SQL](https://img.shields.io/badge/SQL-BBDEFB?style=flat-square&logo=mysql&logoColor=263238)](https://dev.mysql.com/downloads/)
+
+</div>
 
 ### Herramientas y plataformas
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+[![Git](https://img.shields.io/badge/Git-F5B7A1?style=flat-square&logo=git&logoColor=263238)](https://git-scm.com/)
+[![GitHub](https://img.shields.io/badge/GitHub-D5D8DC?style=flat-square&logo=github&logoColor=263238)](https://github.com/)
+[![VS Code](https://img.shields.io/badge/VS_Code-A9CCE3?style=flat-square&logo=visualstudiocode&logoColor=263238)](https://code.visualstudio.com/)
+[![MySQL](https://img.shields.io/badge/MySQL-BBDEFB?style=flat-square&logo=mysql&logoColor=263238)](https://www.mysql.com/)
+[![Supabase](https://img.shields.io/badge/Supabase-A9DFBF?style=flat-square&logo=supabase&logoColor=263238)](https://supabase.com/)
+[![Linux](https://img.shields.io/badge/Linux-F9E79F?style=flat-square&logo=linux&logoColor=263238)](https://www.linux.org/)
 
 ---
 
@@ -57,14 +59,14 @@ Me gusta aprender nuevas herramientas, experimentar con diferentes tecnologías 
 
 ### Mon-Gui — Acordes y rasgueos
 
-Aplicación enfocada en el aprendizaje y práctica de guitarra.
+Aplicación para aprender y practicar guitarra.
 
 - Biblioteca de acordes.
 - Patrones de rasgueo.
 - Gestión de canciones.
 - Integración con Supabase.
 
-[Ver repositorio →](https://github.com/RodriSp1/Mon-Gui-Acordes)
+[Explorar proyecto →](https://github.com/RodriSp1/Mon-Gui-Acordes)
 
 ---
 
@@ -72,9 +74,9 @@ Aplicación enfocada en el aprendizaje y práctica de guitarra.
 
 <div align="center">
 
-<img height="150" src="https://github-readme-stats.vercel.app/api?username=RodriSp1&show_icons=true&hide_border=true&theme=transparent&locale=es" alt="Estadísticas de GitHub">
+<img height="150" src="https://github-readme-stats.vercel.app/api?username=RodriSp1&show_icons=true&theme=default&hide_border=true&title_color=7C83FD&icon_color=9B8FE8&text_color=68738A&bg_color=FFFFFF00&locale=es" alt="Estadísticas">
 
-<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RodriSp1&layout=compact&hide_border=true&theme=transparent&locale=es" alt="Lenguajes más utilizados">
+<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RodriSp1&layout=compact&theme=default&hide_border=true&title_color=7C83FD&text_color=68738A&bg_color=FFFFFF00&locale=es" alt="Lenguajes">
 
 </div>
 
@@ -84,13 +86,12 @@ Aplicación enfocada en el aprendizaje y práctica de guitarra.
 
 <div align="center">
 
-<!-- REEMPLAZA LOS ENLACES CON TUS PERFILES -->
+<!-- REEMPLAZA LOS ENLACES CON TUS USUARIOS -->
 
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/ronits.ss/)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/TU_USUARIO)
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/RodriSp1)
+[![Instagram](https://img.shields.io/badge/Instagram-F7C6D0?style=for-the-badge&logo=instagram&logoColor=8E5266)](https://instagram.com/ronits.ss/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-C5E3F6?style=for-the-badge&logo=linkedin&logoColor=356B91)](https://linkedin.com/in/TU_USUARIO)
+[![Facebook](https://img.shields.io/badge/Facebook-D4E4FF?style=for-the-badge&logo=facebook&logoColor=4267B2)](https://facebook.com/TU_USUARIO)
+[![Discord](https://img.shields.io/badge/Discord-DCD6F7?style=for-the-badge&logo=discord&logoColor=6554A4)](https://discord.com/users/TU_ID)
 
 </div>
 
@@ -98,6 +99,6 @@ Aplicación enfocada en el aprendizaje y práctica de guitarra.
 
 <div align="center">
 
-*Construyendo, aprendiendo y mejorando una línea de código a la vez.*
+*Desarrollando ideas, aprendiendo constantemente y escribiendo código.*
 
 </div>
