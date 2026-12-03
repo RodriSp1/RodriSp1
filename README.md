@@ -86,6 +86,7 @@ Aplicación para organizar canciones, consultar acordes y practicar patrones de 
 - Patrones de rasgueo.
 - Gestión de canciones.
 - Integración con Supabase.
+  <div align="center">
 
 [![Ver proyecto](https://img.shields.io/badge/VER_PROYECTO-C5B8F5?style=for-the-badge&logo=github&logoColor=333333)](https://github.com/RodriSp1/Mon-Gui-Acordes)
 
@@ -94,14 +95,6 @@ Aplicación para organizar canciones, consultar acordes y practicar patrones de 
 ---
 
 <div align="center">
-
-## Estadísticas de GitHub
-
-<img src="https://github-readme-stats.vercel.app/api?username=RodriSp1&show_icons=true&hide_border=true&bg_color=00000000&title_color=A78BFA&icon_color=93C5FD&text_color=C4B5FD&locale=es" width="49%" alt="Estadísticas de GitHub">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RodriSp1&layout=compact&hide_border=true&bg_color=00000000&title_color=A78BFA&text_color=C4B5FD&locale=es" width="49%" alt="Lenguajes más utilizados">
-
-</div>
 
 ---
 
