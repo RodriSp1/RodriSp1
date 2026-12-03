@@ -1,80 +1,83 @@
 
 <div align="center">
 
+<!-- BANNER ANIMADO -->
+<img src="./monkey-pissed.gif" width="100%" alt="Banner animado">
+
+<br>
+
 # Rodri Santini
 
-**Estudiante de Ingeniería en Tecnología de Software**
+### Estudiante de Ingeniería en Tecnología de Software
 
 Campeche, México · Universidad Autónoma de Campeche
 
-[GitHub](https://github.com/RodriSp1)
+[![GitHub](https://img.shields.io/badge/GitHub-RodriSp1-DCD6F7?style=for-the-badge&logo=github&logoColor=333333)](https://github.com/RodriSp1)
 
 </div>
 
 ---
 
+<div align="center">
+
 ## Sobre mí
 
-Estudiante de Ingeniería en Tecnología de Software, apasionado por la programación, el desarrollo de software y la tecnología.
+</div>
 
-Me gusta experimentar con nuevas herramientas, desarrollar proyectos y aprender constantemente.
+<p align="center">
+Estudiante de Ingeniería en Tecnología de Software, apasionado por la programación,
+el desarrollo de software y la tecnología. Me interesa crear soluciones digitales,
+experimentar con nuevas herramientas y desarrollar proyectos que me permitan
+seguir creciendo profesionalmente.
+</p>
 
-- Estudiante de Ingeniería en Tecnología de Software.
-- Interesado en desarrollo de software y ciberseguridad.
-- Explorando bases de datos y desarrollo web.
-- Participante en hackathons y proyectos colaborativos.
+<div align="center">
+
+`Desarrollo de software` · `Bases de datos` · `Ciberseguridad` · `Desarrollo web`
+
+</div>
 
 ---
 
-
----
+<div align="center">
 
 ## Perfil profesional
 
-Soy estudiante de Ingeniería en Tecnología de Software, interesado en incorporarme al entorno profesional para poner en práctica mis conocimientos, adquirir experiencia y seguir desarrollándome como programador.
+<p>
+Busco oportunidades para poner en práctica mis conocimientos, adquirir experiencia
+en entornos profesionales y continuar desarrollándome como programador.
+</p>
 
-### Lo que puedo aportar
+### ¿Qué puedo aportar?
 
-- Conocimientos en programación y desarrollo de software.
-- Desarrollo de proyectos académicos y personales.
-- Manejo de bases de datos y herramientas de desarrollo.
-- Capacidad para trabajar en equipo y colaborar en proyectos.
-- Interés por aprender nuevas tecnologías y resolver problemas.
+| Área | Conocimientos y experiencia |
+|:---:|:---|
+| Programación | Python, Java y JavaScript |
+| Bases de datos | MySQL y Supabase |
+| Desarrollo web | HTML5 y CSS3 |
+| Colaboración | Trabajo en equipo y hackathons |
+| Formación | Excel y cursos de ciberseguridad |
 
-### Experiencia y formación complementaria
+### Formación complementaria
 
 - Participación en hackathons universitarios.
 - Certificación en Excel.
 - Cursos complementarios de ciberseguridad.
-- Formación continua en desarrollo de software.
+- Desarrollo de proyectos académicos y personales.
 
-### Busco oportunidades en
+### Oportunidades de interés
 
-- Prácticas profesionales.
-- Programador Junior.
-- Desarrollo de software.
-- Desarrollo web.
-- Colaboraciones en proyectos tecnológicos.
-
-<div align="center">
-
-**¿Tienes una oportunidad o un proyecto interesante?**
-
-Estoy abierto a colaborar y seguir aprendiendo.
-
-[![Contactar por correo](https://img.shields.io/badge/Contactarme-EAACA8?style=for-the-badge&logo=gmail&logoColor=white)](mailto:TU_CORREO)
-
-[![Descargar CV](https://img.shields.io/badge/Mi_Curriculum-AEC6CF?style=for-the-badge&logo=readthedocs&logoColor=white)](URL_DE_TU_CV)
+`Prácticas profesionales` · `Desarrollador Junior` · `Desarrollo web` · `Proyectos tecnológicos`
 
 </div>
 
 ---
 
+<div align="center">
+
 ## Tecnologías
 
 ### Lenguajes de programación
-
-<div align="left">
 
 [![Python](https://img.shields.io/badge/Python-A8DADC?style=flat-square&logo=python&logoColor=263238)](https://www.python.org/downloads/)
 [![Java](https://img.shields.io/badge/Java-F4B183?style=flat-square&logo=openjdk&logoColor=263238)](https://www.oracle.com/java/technologies/downloads/)
@@ -82,8 +85,6 @@ Estoy abierto a colaborar y seguir aprendiendo.
 [![HTML5](https://img.shields.io/badge/HTML5-F5B7A1?style=flat-square&logo=html5&logoColor=263238)](https://developer.mozilla.org/es/docs/Web/HTML)
 [![CSS3](https://img.shields.io/badge/CSS3-A9CCE3?style=flat-square&logo=css3&logoColor=263238)](https://developer.mozilla.org/es/docs/Web/CSS)
 [![SQL](https://img.shields.io/badge/SQL-BBDEFB?style=flat-square&logo=mysql&logoColor=263238)](https://dev.mysql.com/downloads/)
-
-</div>
 
 ### Herramientas y plataformas
 
@@ -94,34 +95,50 @@ Estoy abierto a colaborar y seguir aprendiendo.
 [![Supabase](https://img.shields.io/badge/Supabase-A9DFBF?style=flat-square&logo=supabase&logoColor=263238)](https://supabase.com/)
 [![Linux](https://img.shields.io/badge/Linux-F9E79F?style=flat-square&logo=linux&logoColor=263238)](https://www.linux.org/)
 
+</div>
+
 ---
 
-## Proyectos
+<div align="center">
+
+## Proyectos destacados
 
 ### Mon-Gui — Acordes y rasgueos
 
-Aplicación para aprender y practicar guitarra.
+Aplicación enfocada en el aprendizaje y la práctica de guitarra, diseñada para organizar canciones, consultar acordes y practicar patrones de rasgueo.
+
+**Características**
 
 - Biblioteca de acordes.
 - Patrones de rasgueo.
 - Gestión de canciones.
 - Integración con Supabase.
 
-[Explorar proyecto →](https://github.com/RodriSp1/Mon-Gui-Acordes)
+[![Ver proyecto](https://img.shields.io/badge/VER_PROYECTO-C5B8F5?style=for-the-badge&logo=github&logoColor=333333)](https://github.com/RodriSp1/Mon-Gui-Acordes)
+
+</div>
 
 ---
-<!-- GIF PRINCIPAL -->
-<img src="./monkey-pissed.gif" width="100%" alt="Rodri programando">
-
----
-
-## Redes sociales
 
 <div align="center">
 
-<!-- REEMPLAZA LOS ENLACES CON TUS USUARIOS -->
+## Estadísticas de GitHub
 
-[![Instagram](https://img.shields.io/badge/Instagram-F7C6D0?style=for-the-badge&logo=instagram&logoColor=8E5266)](https://instagram.com/ronits.ss/)
+<img src="https://github-readme-stats.vercel.app/api?username=RodriSp1&show_icons=true&hide_border=true&bg_color=00000000&title_color=A78BFA&icon_color=93C5FD&text_color=C4B5FD&locale=es" height="160" alt="Estadísticas de GitHub">
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RodriSp1&layout=compact&hide_border=true&bg_color=00000000&title_color=A78BFA&text_color=C4B5FD&locale=es" height="160" alt="Lenguajes más utilizados">
+
+</div>
+
+---
+
+<div align="center">
+
+## Redes sociales
+
+Conectemos y compartamos ideas.
+
+[![Instagram](https://img.shields.io/badge/Instagram-F7C6D0?style=for-the-badge&logo=instagram&logoColor=8E5266)](https://instagram.com/ronits.ss)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-C5E3F6?style=for-the-badge&logo=linkedin&logoColor=356B91)](https://linkedin.com/in/TU_USUARIO)
 [![Facebook](https://img.shields.io/badge/Facebook-D4E4FF?style=for-the-badge&logo=facebook&logoColor=4267B2)](https://facebook.com/TU_USUARIO)
 [![Discord](https://img.shields.io/badge/Discord-DCD6F7?style=for-the-badge&logo=discord&logoColor=6554A4)](https://discord.com/users/TU_ID)
